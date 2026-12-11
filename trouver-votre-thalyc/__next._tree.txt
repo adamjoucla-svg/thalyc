@@ -1,0 +1,6 @@
+:HL["/thalyc/_next/static/chunks/34bzhal2iyn3w.css","style"]
+:HL["/thalyc/_next/static/media/cb4b92673aedbbad-s.p.0-95eo-012xnf.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/thalyc/_next/static/media/e8020468b283096f-s.p.2qpii4b6jmzj9.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+2:[["children",{"s":"__PAGE__","h":160}]]
+1:[["children",{"s":"trouver-votre-thalyc","h":96,"c":"$Q2"}]]
+0:{"b":"6u-nVZc6RlVTCysn4nDu4","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
